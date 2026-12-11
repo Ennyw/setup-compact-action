@@ -45,7 +45,6 @@ jobs:
       - name: Verify installation
         run: |
           compact compile --version
-          echo "Installed version: ${{ steps.setup-compact.outputs.compact-version }}"
           echo "Cache hit: ${{ steps.setup-compact.outputs.cache-hit }}"
 
   test-specific-version:
@@ -64,7 +63,6 @@ jobs:
       - name: Verify installation
         run: |
           compact compile --version
-          echo "Installed version: ${{ steps.setup-compact.outputs.compact-version }}"
 
   test-cache:
     name: Test caching behavior
